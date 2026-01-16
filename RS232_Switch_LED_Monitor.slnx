@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="RS232_Switch_LED_Monitor/RS232_Switch_LED_Monitor.vcxproj" />
+</Solution>
